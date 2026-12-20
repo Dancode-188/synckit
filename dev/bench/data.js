@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797164821340,
+  "lastUpdate": 1797740117777,
   "repoUrl": "https://github.com/Dancode-188/synckit",
   "entries": {
     "Rust Benchmark": [
@@ -11249,6 +11249,256 @@ window.BENCHMARK_DATA = {
             "name": "empty_delta",
             "value": 2906,
             "range": "± 53",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Daniel Bitengo",
+            "username": "Dancode-188",
+            "email": "danbitengo@gmail.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "00b059ca816eda2c4aa5d07a37e03f4e6d6057d8",
+          "message": "docs: correct verification and stress-test claims (#132)\n\nCorrects docs that overstated what the TLA+ models and the stress test\nshow. The models check algorithm designs within small bounds, not the\nRust and TypeScript implementations, so \"zero data loss\" and \"TLA+ proof\"\nwere wrong. The stress-test figure also understated the recorded result\n(284 days, 24.5M operations, 99.99% acknowledged).\n\nDocs only, no code changes. Also removes the Yjs/Automerge/RGA\nverification comparison tables, and adds \"What verification covers\" to\nprotocol/tla/README.md.",
+          "timestamp": "2026-11-05T07:53:58Z",
+          "url": "https://github.com/Dancode-188/synckit/commit/00b059ca816eda2c4aa5d07a37e03f4e6d6057d8"
+        },
+        "date": 1797740116968,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "single_field_update",
+            "value": 42,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "field_get",
+            "value": 13,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "document_merge/10",
+            "value": 1225,
+            "range": "± 48",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "document_merge/50",
+            "value": 7578,
+            "range": "± 356",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "document_merge/100",
+            "value": 14934,
+            "range": "± 699",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "document_merge/500",
+            "value": 74385,
+            "range": "± 3920",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "batch_updates/10",
+            "value": 1042,
+            "range": "± 172",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "batch_updates/100",
+            "value": 8952,
+            "range": "± 652",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "batch_updates/1000",
+            "value": 65777,
+            "range": "± 3284",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "conflict_resolution",
+            "value": 46,
+            "range": "± 2",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "document_to_json",
+            "value": 8344,
+            "range": "± 213",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "vector_clock_tick",
+            "value": 29,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "vector_clock_compare",
+            "value": 99,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "vector_clock_merge/2",
+            "value": 67,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "vector_clock_merge/5",
+            "value": 171,
+            "range": "± 9",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "vector_clock_merge/10",
+            "value": 618,
+            "range": "± 19",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "vector_clock_merge/50",
+            "value": 2136,
+            "range": "± 122",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "vector_clock_get",
+            "value": 12,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "vector_clock_clone",
+            "value": 1248,
+            "range": "± 82",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "concurrent_ticks/10",
+            "value": 417,
+            "range": "± 21",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "concurrent_ticks/100",
+            "value": 4288,
+            "range": "± 85",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "concurrent_ticks/1000",
+            "value": 42453,
+            "range": "± 1444",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "compute_delta/10",
+            "value": 990,
+            "range": "± 56",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "compute_delta/50",
+            "value": 7577,
+            "range": "± 200",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "compute_delta/100",
+            "value": 15257,
+            "range": "± 667",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "compute_delta/500",
+            "value": 80056,
+            "range": "± 1898",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "compute_partial_delta/10",
+            "value": 1139,
+            "range": "± 30",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "compute_partial_delta/25",
+            "value": 3735,
+            "range": "± 115",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "compute_partial_delta/50",
+            "value": 7576,
+            "range": "± 388",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "compute_partial_delta/100",
+            "value": 15190,
+            "range": "± 682",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "apply_delta/10",
+            "value": 1260,
+            "range": "± 66",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "apply_delta/50",
+            "value": 7158,
+            "range": "± 122",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "apply_delta/100",
+            "value": 14648,
+            "range": "± 950",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "apply_delta/500",
+            "value": 74645,
+            "range": "± 1711",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "merge_deltas/2",
+            "value": 12234,
+            "range": "± 845",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "merge_deltas/5",
+            "value": 35477,
+            "range": "± 1134",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "merge_deltas/10",
+            "value": 73526,
+            "range": "± 6047",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "empty_delta",
+            "value": 1851,
+            "range": "± 14",
             "unit": "ns/iter"
           }
         ]
